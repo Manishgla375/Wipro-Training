@@ -1,0 +1,17 @@
+
+Assignment 3: Feature Branches and Hotfixes
+Create a 'hotfix' branch to fix an issue in the main code. Merge the 'hotfix' branch into 'main' ensuring that the issue is resolved.
+
+Commands:
+
+git checkout -b hotfix
+
+git branch
+
+notepad addfile.txt
+
+git status
+
+git merge hotfix
+
+git push origin Master

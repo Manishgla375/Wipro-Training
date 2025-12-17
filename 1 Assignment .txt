@@ -1,0 +1,17 @@
+Assignment 1: Initialize a new Git repository in a directory of your choice. Add a simple text file to the repository and make the first commit.
+
+Commands:-
+
+git init
+
+git add Assignment.txt
+
+git status
+
+git commit --m "Added linus Assignment1"
+
+git remote add origin https://github.com/Manishgla375/Wipro-Training-Work.git
+
+git branch Manish
+
+git push origin Manish

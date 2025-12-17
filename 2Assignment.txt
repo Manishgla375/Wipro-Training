@@ -1,0 +1,12 @@
+Assignment 2: Branch Creation and Switching
+Create a new branch named 'feature' and switch to it. Make changes in the 'feature' branch and commit them.
+
+Commands:
+
+git branch feature
+
+git checkout feature
+
+git commit -m "Updated newfile.txt in feature branch
+
+git push origin feature
